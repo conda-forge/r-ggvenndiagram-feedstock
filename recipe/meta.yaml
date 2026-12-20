@@ -3,7 +3,7 @@
 
 package:
   name: r-ggvenndiagram
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d7d66b6aa17fa01d7231d4e0548d9a34dad0b808d57bc444925c10fe5bdcdbdb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
